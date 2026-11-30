@@ -9,7 +9,7 @@
                         <title>Product Abstract Attributes Management</title>
                         <bundle>product-attribute-gui</bundle>
                         <controller>view</controller>
-                        <action>productAbstract</action>
+                        <action>product-abstract</action>
                         <visible>0</visible>
                     </product-abstract-attribute-gui>
                     <product-concrete-attribute-gui>
